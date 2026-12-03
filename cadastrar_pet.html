@@ -1,0 +1,13 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Cadastrar pet | Bicho Bom</title><link rel="stylesheet" href="style.css"></head>
+<body><div class="container"><h1>Bicho Bom</h1><p class="subtitulo">Cadastro dos pets atendidos</p><div class="formulario"><h2>Cadastrar pet</h2>
+<form action="cadastrar_pet.php" method="post" enctype="multipart/form-data">
+<label for="nome">Nome do pet:</label><input type="text" id="nome" name="nome" required>
+<label for="dono">Dono (nome do cliente):</label><input type="text" id="dono" name="dono" required>
+<label for="especie">Espécie:</label><select id="especie" name="especie" required><option value="">Selecione</option><option>Cachorro</option><option>Gato</option><option>Ave</option><option>Roedor</option><option>Outro</option></select>
+<label for="raca">Raça:</label><input type="text" id="raca" name="raca" required>
+<label for="sexo">Sexo:</label><select id="sexo" name="sexo" required><option value="">Selecione</option><option>Macho</option><option>Fêmea</option></select>
+<label for="idade">Idade (anos):</label><input type="number" id="idade" name="idade" min="0" required>
+<label for="foto">Foto do pet (máximo 2 MB):</label><input type="file" id="foto" name="foto" accept=".jpg,.jpeg,.png,.webp,.gif">
+<button type="submit" style="width:100%">Cadastrar pet</button></form>
+<div class="acoes"><a class="botao secundario" href="listar_pets.php">Listar pets</a><a class="botao secundario" href="index.php">Voltar ao painel</a></div>
+</div></div></body></html>
